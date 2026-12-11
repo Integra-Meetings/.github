@@ -1,0 +1,34 @@
+name: Solicitar funcionalidad o cambio
+description: Algo nuevo o un cambio que pide el cliente o el equipo
+title: "[Feature]: "
+labels: ["feature"]
+body:
+  - type: textarea
+    id: que
+    attributes:
+      label: ¿Qué se necesita?
+      description: Describe la funcionalidad o el cambio.
+    validations:
+      required: true
+  - type: textarea
+    id: para-que
+    attributes:
+      label: ¿Para qué?
+      description: ¿Qué problema resuelve o qué objetivo cumple?
+    validations:
+      required: true
+  - type: input
+    id: solicitante
+    attributes:
+      label: ¿Quién lo pidió?
+      placeholder: Cliente, área o persona
+  - type: input
+    id: fecha
+    attributes:
+      label: Fecha límite
+      placeholder: Ej. antes del evento del 15 de marzo
+  - type: textarea
+    id: referencias
+    attributes:
+      label: Referencias
+      description: Diseños, ejemplos, capturas o enlaces.
